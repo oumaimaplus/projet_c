@@ -1,6 +1,0 @@
-Machine_A1|30/11/2026|180.500|Ahmed|En maintenance|En marche|Moteur|9
-Machine_B1|30/11/2026|95.000|Mohamed|En maintenance|En marche|Capteur|8
-Machine_C1|30/11/2026|220.750|Aucun technicien disponible|En maintenance|En marche|Courroie|7
-Machine_D1|30/11/2026|145.300|Aucun technicien disponible|En maintenance|En marche|Pompe|6
-Machine_A2|30/11/2026|310.000|Aucun technicien disponible|En maintenance|En marche|Circuit|5
-Machine_E1|30/11/2026|125.600|Aucun technicien disponible|En maintenance|En marche|Filtre|4
