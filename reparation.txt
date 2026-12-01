@@ -1,6 +1,0 @@
-Machine_A1|180.500|30/11/2026|reparee
-Machine_B1|95.000|30/11/2026|reparee
-Machine_C1|220.750|30/11/2026|reparee
-Machine_D1|145.300|30/11/2026|reparee
-Machine_A2|310.000|30/11/2026|reparee
-Machine_E1|125.600|30/11/2026|reparee
