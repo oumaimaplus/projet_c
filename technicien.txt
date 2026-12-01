@@ -1,3 +1,0 @@
-11111111|Ahmed|Categorie_A|1
-22222222|Mohamed|Categorie_B|1
-33333333|Sami|Categorie_C|0
