@@ -1,0 +1,16 @@
+1001|Machine_A1|Categorie_A|En panne|Moteur|9|20/11/2026
+1002|Machine_B1|Categorie_B|En panne|Capteur|8|19/11/2026
+1003|Machine_C1|Categorie_C|En panne|Courroie|7|18/11/2026
+1004|Machine_D1|Categorie_D|En panne|Pompe|6|17/11/2026
+1005|Machine_A2|Categorie_A|En panne|Circuit|5|16/11/2026
+1006|Machine_E1|Categorie_E|En panne|Filtre|4|15/11/2026
+1007|Machine_B2|Categorie_B|En marche|Aucun|0|14/11/2026
+1008|Machine_C2|Categorie_C|En marche|Aucun|0|13/11/2026
+
+
+Machine_A1|180.500|30/11/2026|reparee
+Machine_B1|95.000|30/11/2026|reparee
+Machine_C1|220.750|30/11/2026|reparee
+Machine_D1|145.300|30/11/2026|reparee
+Machine_A2|310.000|30/11/2026|reparee
+Machine_E1|125.600|30/11/2026|reparee
